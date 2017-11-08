@@ -1,2 +1,2 @@
-WIUKOMMÄ
+WIKIKOMMÄ
 
